@@ -1,0 +1,31 @@
+.env
+.venv/
+.runtime/
+.run/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+node_modules/
+.next/
+coverage/
+*.log
+*.pid
+celerybeat-schedule*
+.DS_Store
+.idea/
+.vscode/
+# Next.js
+.next/
+.next-dev/
+apps/web/.next/
+apps/web/.next-dev/
+
+# Node modules
+node_modules/
