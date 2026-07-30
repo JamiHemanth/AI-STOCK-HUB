@@ -506,5 +506,3 @@ evidence.
 
 No license has been selected. All rights are reserved until the project owner adds an
 explicit license.
-U p d a t e d   b y   J a m i H e m a n t h  
- 
